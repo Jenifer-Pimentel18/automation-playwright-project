@@ -1,0 +1,12 @@
+{
+    "adminUser":{
+        "email": "mledezma@testertestarudo.com"
+          },
+    "studentUser":{
+        "email": "j.testercompras@yopmail.com"
+          },
+    "notvalidUser":{
+        "email": "mledezma@testertestarudo.com"
+      
+    }
+}
